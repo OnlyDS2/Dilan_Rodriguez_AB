@@ -1,0 +1,29 @@
+h1 {
+
+	font-family: fantasy; size: 100px; color: orange; font-style: cursive;
+
+}
+
+p{
+
+	color: pink;
+}
+
+#lavish{
+
+	background-color: skyblue; size: 25px; color: darkorange;
+}
+
+.ride{ border: 5px; border-color: brown; border-style: double;}
+.letter_y{color: lightskyblue;}
+.letter_z{color: black;}
+a{color: purple; text-decoration: underline	;}
+
+
+body{
+
+margin: 45px;
+padding: 55px;
+
+
+}

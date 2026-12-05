@@ -1,0 +1,75 @@
+header{
+
+	background-color: lightpink;
+	text-align: center;
+	font: 50px arial bold;
+	text-decoration-color: inherit;
+	color: darkblue;
+}
+/*NAV*/
+
+#menu a{
+	display: block;
+	margin: 40px;
+	padding: 20;
+	text-align: center;
+	width: 90%;
+}
+
+/*Estilo menu encima del enlace*/
+
+#menu a:hover{
+	background-color: cyan;
+
+}
+
+#menu	a:visited{
+	color:;
+}
+
+div{
+	border: double blue 15px;
+	padding: 20px;
+	margin: 20px;
+	border-radius: 190px;
+}
+
+aside{
+	display: block;
+	background: lightgreen;
+	float: right;
+	width: 45%;
+	height: 150px;
+	margin: 5px; text-align: center;
+	border: double red;
+}
+
+aside img{
+	width: 20%;
+	height: 40%;
+}
+
+
+
+article{
+	background-color: rosybrown;
+	text-align: center;
+	font-weight: bold;
+	display: inline-block;
+	width: 50%;
+	height: 30%;
+	border-style: solid;
+	padding: 8px;
+	margin: 20px;
+}
+
+footer {
+	background-color: blue;
+	height: 100px;
+	border: dotted greenyellow;
+	padding: 10px;
+	color: lightgoldenrodyellow;
+	text-align: center;
+	align-content: center;
+	margin: 5px;
+}

@@ -1,0 +1,89 @@
+body{
+
+	margin: 20px;
+	padding: 40px;
+}
+
+div{
+
+	margin: 20px;
+	border-radius: 50px;
+	border-style: dashed;
+	border-color: lightcoral;
+	background-color: darkgray;
+	padding: 40px;
+	text-align: center;
+}
+
+
+#dimensiones {
+
+	margin: 30px;
+	border-radius: 40px;
+	border-style: dashed;
+	border-color: lightcoral;
+	background-color: darkgray;
+	padding: 10px;
+	text-align: center;
+	width: 10%;
+	height: 10%;     
+}
+
+#rangodimensiones{
+	max-height: 8%%;
+	min-height: 5%;
+	max-width: 8%;
+	min-width: 5%;
+}
+
+.zonas{
+
+	border-top: 6px;
+	border-top-color: skyblue;
+	/*border-top-style: dashed;*/
+
+	border-bottom: 10px;\
+	border-bottom-color: lightgoldenrodyellow;
+
+	border-left: 8px;
+	border-left-color: orange;
+
+	border-right: 9px;
+	border-right-color: greenyellow;
+
+	border-style: solid dashed double dotted;
+}
+
+#modificartaman {
+	width: 15%;
+	height: 30%;
+	display: inline-block;
+}
+
+.box{
+	display: flex;
+	justify-content: center;
+}
+
+.grid-contenedor {
+	margin: 6%;
+	padding: 6%;
+	background-color: skyblue;
+	border-style: dotted;
+	display: grid;
+	grid-template-rows: 20% 20% 20%;
+	grid-template-columns: 20% 20% 20% 20%;
+	grid-gap: 10%;
+	align-items: center;
+	justify-content: center;
+}
+
+footer {
+	background-color: blue;
+	height: 100px;
+	border: dotted greenyellow;
+	padding: 10px;
+	color: lightgoldenrodyellow;
+	text-align: center;
+	align-content: center;
+}

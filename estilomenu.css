@@ -1,0 +1,47 @@
+	header{
+	margin: auto;
+	width: 500px;
+	font-family: arial, sans-serif;
+
+	}
+
+
+	ul,ol{
+		list-style: none;
+
+	}
+
+	.nav > li{
+		float: right;
+	}
+	.nav li a{
+		background-color: darkblue;
+		color: yellow;
+		text-decoration: none;
+		padding: 10px 12 px;
+		display: inline;
+	}
+
+	.nav li a:hover{
+		background-color: red;
+		text-decoration: underline;
+	}
+
+	.nav li ul{
+		display: none;
+		position: absolute;
+		min-width: 140px;
+	}
+
+
+	.nav li:hover > ul{
+		display: inline;
+
+	} 
+
+	.nav li ul li{
+		position: relative;
+		right: 40px;
+		/*left: 120px;*/
+		 top: 0px;
+	}

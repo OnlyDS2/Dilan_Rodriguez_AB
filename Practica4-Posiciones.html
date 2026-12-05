@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+
+	<title>Paractica CSS Posiciones</title>
+	<style type="text/css">
+		/*1. Estilos Estaticos*/
+
+		.estatico{
+			height: 80px;
+			width: 80px;
+			background-color: green;
+			border: 3px red dashed;
+		}
+
+		/*2. Moviendo Estatico a la derecha*/
+
+		#moviendoestatico{
+			right: 200px;
+		}
+
+		/*3. Moviendo Relativo a la derecha*/
+		.relativo{
+			height: 80px;
+			width: 80px;
+			background-color: yellow;
+			border: 3px red dashed;
+		}
+
+		#moviendorelativo{
+			left: 400px;
+			position: relative;
+		}
+
+		/*4. Absoluto*/
+		.absoluto{
+			height: 80px;
+			width: 80px;
+			background-color: cyan;
+			border: 3px red double;
+		}
+
+		#moviendoabsoluto{
+			position: absolute;
+			top: 900px;
+			left: 100px;
+		}
+
+		/*4. Fixed*/
+
+		.fixed{
+			height: 80px;
+			width: 80px;
+			background-color: lightgreen;
+			border: 3px red double;
+		}
+
+		#primerfixed{
+			height: 500px;
+		}
+
+		#moviendofixed{
+
+			position: fixed;
+			top: 100px;
+			left: 950px;
+		}
+	
+	img{
+		height: 80px;
+		width: 80px;
+		border: 3px red dashed;
+	}
+
+
+
+	</style>
+</head>
+<body>
+<div class="estatico"> </div>
+<div id="moviendoestatico" class="estatico"> </div>
+<div class="estatico"> </div>
+
+
+<!--Div Relativo-->
+<div class="relativo"> </div>
+<div id="moviendorelativo" class="relativo"> </div>
+<div class="relativo"> </div>
+
+<!--Div Absolutos-->
+<div class="absoluto"></div>
+<div id="moviendoabsoluto" class="absoluto"></div>
+<div class="absoluto"></div>
+
+<!--Div fixed-->
+<div id="primerfixed" class="fixed"></div>
+<div id="moviendofixed" class="fixed"></div>
+<img src="Logo_refinado_y_eleg.png" id="moviendofixed">
+<div class="fixed"></div>
+
+
+</body>
+</html>
